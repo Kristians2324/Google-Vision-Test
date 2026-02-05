@@ -1,0 +1,6 @@
+# Ignore the environment variables and any JSON keys
+
+*.json
+__pycache__/
+
+.env
